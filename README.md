@@ -57,7 +57,7 @@ The schedule is set in `wrangler.toml`:
 
 ```toml
 [triggers]
-crons = ["0 3 * * *"]
+crons = ["17 3 * * *"]
 ```
 
 Once a day is enough. Please do not fetch the list more often than
