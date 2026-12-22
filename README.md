@@ -40,8 +40,8 @@ After deploying, add the secrets listed below under
 ### Option B: Manual deployment
 
 ```bash
-git clone https://github.com/<USER>/<REPO>.git
-cd <REPO>
+git clone https://github.com/Escargo1/spamhaus-asn-drop-updater-for-cloudflare.git
+cd spamhaus-asn-drop-updater-for-cloudflare
 npx wrangler deploy
 npx wrangler secret put CF_ZONE_ID
 npx wrangler secret put CF_API_TOKEN
@@ -63,7 +63,7 @@ The schedule is set in `wrangler.toml`:
 crons = ["17 3 * * *"]
 ```
 
-Once a day is enough. Please do not fetch the list more often than
+Once a day is enough, it is set to 17 minutes after 3 o'clock (3:17 UTC). Please do not fetch the list more often than
 necessary.
 
 ## Manual trigger
@@ -77,7 +77,7 @@ https://<your-worker>.workers.dev/?key=<TRIGGER_KEY>
 The response shows the result, for example:
 
 ```
-Success! Rule updated. 350 of 350 ASNs in rule (2512 of 4096 characters used).
+Success! Rule updated. 507 of 507 ASNs in rule (3406 of 4096 characters used).
 ```
 
 **Important:** Without `TRIGGER_KEY`, anyone who knows the URL can trigger
