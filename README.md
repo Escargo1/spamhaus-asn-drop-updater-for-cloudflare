@@ -21,9 +21,12 @@ If nothing has changed, no update is sent.
 ## Requirements
 
 - A Cloudflare account with at least one zone
-- An API token with the permission **Zone → Zone WAF → Edit** for that zone
+- An API token with the permission **Zone → Zone WAF → Edit** for that zone. You find the settings here: .../settings/profile/api-tokens
 - The Zone ID (see the zone's overview page in the dashboard)
 - For manual deployment: [Node.js](https://nodejs.org/) and Wrangler
+
+## Success
+You see all your WAF rules here: .../URL.TLD/security/security-rules
 
 ## Setup
 
