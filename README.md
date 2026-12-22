@@ -6,6 +6,16 @@ A small Cloudflare Worker that keeps a WAF custom rule in sync with the
 [Spamhaus ASN-DROP list](https://www.spamhaus.org/blocklists/do-not-route-or-peer/).
 Requests from networks (ASNs) listed by Spamhaus are blocked at the edge.
 
+Spamhaus's "Don't Route Or Peer" (DROP) lists cover the worst of the worst
+sources of internet traffic: networks that are hijacked or operated by
+spammers and cyber criminals. Spamhaus makes them available free of charge
+to anyone who wants to add this layer of protection.
+
+This Worker uses the ASN-DROP list, which names entire autonomous systems
+(identified by their AS numbers, or ASNs) rather than individual IP ranges.
+Because Cloudflare can match requests by ASN, a single rule blocks all of
+these networks, no matter how many IP addresses each one covers.
+
 Works on the **Free plan**: no IP lists or paid features required.
 
 ## How it works
