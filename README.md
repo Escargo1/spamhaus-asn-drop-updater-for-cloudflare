@@ -32,7 +32,7 @@ You see all your WAF rules here: .../URL.TLD/security/security-rules
 
 ### Option A: Deploy button
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/<USER>/<REPO>)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Escargo1/spamhaus-asn-drop-updater-for-cloudflare)
 
 After deploying, add the secrets listed below under
 **Worker → Settings → Variables and Secrets**.
